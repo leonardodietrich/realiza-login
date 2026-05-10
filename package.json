@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "mocha": "^11.7.5"
+  },
+  "name": "realiza-login",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonardodietrich/realiza-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/leonardodietrich/realiza-login/issues"
+  },
+  "homepage": "https://github.com/leonardodietrich/realiza-login#readme"
+}
